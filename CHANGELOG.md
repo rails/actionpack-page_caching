@@ -1,3 +1,9 @@
+## 1.2.6 (Unreleased)
+
+- Ship less files with the gem.
+
+  _Dave Corson-Knowles_
+
 ## 1.2.5 (September 21, 2026)
 
 - Fix directory check for directory with shared prefix
