@@ -9,8 +9,7 @@ Gem::Specification.new do |gem|
   gem.license       = "MIT"
 
   gem.required_ruby_version = ">= 1.9.3"
-  gem.files         = `git ls-files -- lib CHANGELOG.md LICENSE.txt README.md`.split($/)
-  gem.executables   = gem.files.grep(%r{^bin/}).map { |f| File.basename(f) }
+  gem.files         = Dir["CHANGELOG.md", "README.md", "LICENSE.txt", "lib/**/*.rb"]
   gem.require_paths = ["lib"]
   gem.license       = "MIT"
 
