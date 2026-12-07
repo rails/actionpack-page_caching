@@ -1,6 +1,6 @@
 Gem::Specification.new do |gem|
   gem.name = "actionpack-page_caching"
-  gem.version = "1.2.5"
+  gem.version = "1.2.6"
 
   gem.author = "David Heinemeier Hansson"
   gem.email = "david@loudthinking.com"
