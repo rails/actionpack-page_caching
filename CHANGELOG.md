@@ -1,4 +1,4 @@
-## 1.2.6 (Unreleased)
+## 1.2.6 (December 7, 2026)
 
 - Ship less files with the gem.
 
